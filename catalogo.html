@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catalogo</title>
+    <link rel="stylesheet" href="assets/catalogo-styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="menu container">
+            <img class="logo" src="assets/img/pastelera-mil-sabores-high-resolution-logo-transparent.png" alt="">
+            <input type="checkbox" id="menu"/>
+            <label for="menu">
+                <img src="assets/img/icons8-menu-96.png" class="menu-icono" alt="menu">
+            </label>
+            <nav class="nav-bar">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="catalogo.html">Catalogo</a></li>
+                    <li><a href="aboutus.html">Sobre Nosotros</a></li>
+                    <li><a href="#">Blogs y Noticias</a></li>
+                </ul>
+            </nav>
+
+            <div>
+                <div class="dropdown" style="float:right;">
+                    <button class="dropbtn"><img src="assets/img/icons8-usuario-femenino-en-círculo-100.png" alt=""></button>
+                    <div class="dropdown-content">
+                        <a href="#">Inicar sesión</a>
+                        <a href="#">Carrito de compra</a>
+                        <a href="#">Seguiniento</a>
+                    </div>
+                </div>
+            </div>
+        </div>    
+    </header>   
+
+    <div class="row">
+        <div class="left">
+            <input type="text" id="mySearch" onkeyup="myFunction()" placeholder="Search.." title="Type in a category">
+            <ul id="myMenu">
+                <li><a href="#">Tortas cuadradas</a></li>
+                <li><a href="#">Tortas circular</a></li>
+                <li><a href="#">Postres individuales</a></li>
+                <li><a href="#">Productos sin azucar</a></li>
+                <li><a href="#">Pasteles tradicional</a></li>
+                <li><a href="#">Productos sin gluten</a></li>
+                <li><a href="#">Productos Veganos</a></li>
+                <li><a href="#">Tortas especiales</a></li>
+            </ul>
+        </div>
+        <div>
+            <main class="products container" id="list-1">
+        <h2>Catalogo</h2>
+        <div class="product-content">
+
+            <div class="product">
+                <img src="assets/img-product/TC001.jpg" alt="Torta Cuadrada de chocolate">
+                <div class="product-decription">
+                    <h3>Torta Cuadrada de chocolate</h3>
+                    <p>Deliciosa torta de chocolate con capas de ganache y un toque de avellanas. Personalizado con mensajes especiales en crema.</p>
+                    <p class="price">$45.000</p>
+                    <a href="#" class="agregar-carrito btn-2" data-id="TC001">Agregar al carrito</a>
+                </div>
+            </div>
+
+
+            <div class="product">
+                <img src="assets/img-product/TC002.jpg" alt="Torta Cuadrada de frutas"/>
+                <div class="product-decription">
+                    <h3>Torta Cuadrada de frutas</h3>
+                    <p>Una mezcla de frutas frescas y crema chantilly sobre un suave bizcocho de vainilla, ideal para celebraciones.</p>
+                    <p class="price">$50.000</p>
+                    <a href="#" class="agregar-carrito btn-2" data-id="TC002">Agregar al carrito</a>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="assets/img-product/TT001.jpg" alt="Torta circular de vainilla">
+                <div class="product-decription">
+                    <h3>Torta circular de vainilla</h3>
+                    <p>Bizcocho de vainilla clasico relleno con crema pástelera y cubierto en un glaseado dulce, perfecto para cualquier ocasión.</p>
+                    <p class="price">$40.000</p>
+                    <a href="#" class="agregar-carrito btn-2" data-id="TT001">Agregar al carrito</a>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="assets/img-product/TT002.jpg" alt="Torta circular de manjar">
+                <div class="product-decription">
+                    <h3>Torta circular de manjar</h3>
+                    <p>Torta tradicional chilena con manjar y nueces, un deleite para los amantes de los sabores dulces y clasicos.</p>
+                    <p class="price">$42.000</p>
+                    <a href="#" class="agregar-carrito btn-2" data-id="TT002">Agregar al carrito</a>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="assets/img-product/PI001.jpg" alt="Mousse de chocolate">
+                <div class="product-decription">
+                    <h3>Mousse de chocolate</h3>
+                    <p>Postre individual cremoso y suave, hecho con chocolate de alta calidad, ideal para los amantes del chocolate.</p>
+                    <p class="price">$5.000</p>
+                    <a href="#" class="agregar-carrito btn-2" data-id="PI001">Agregar al carrito</a>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="assets/img-product/PI002.jpg" alt="Tiramisu clasico">
+                <div class="product-decription">
+                    <h3>Tiramisu clasico</h3>
+                    <p>Un postre italiano individual con capas de café, mascarpone y cacao, perfecto para finalizar cualquier comida.</p>
+                    <p class="price">$5.500</p>
+                    <a href="#" class="agregar-carrito btn-2" data-id="PI002">Agregar al carrito</a>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="assets/img-product/PSA001.jpg" alt="Torat sin azucar de naranja">
+                <div class="product-decription">
+                    <h3>Torta sin azucar de naranja</h3>
+                    <p>Torta ligera y deliciosa, endulzada naturalmente, ideal para quienes buscan opciones más saludables</p>
+                    <p class="price">$45.000</p>
+                    <a href="#" class="agregar-carrito btn-2" data-id="PSA001">Agregar al carrito</a>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="assets/img-product/PSA002.jpg" alt="Cheesecake sin azucar">
+                <div class="product-decription">
+                    <h3>Cheesecake sin azucar</h3>
+                    <p>Suave y cremoso, este cheesecake es una opción perfecta para disfrutar sin culpa.</p>
+                    <p class="price">$45.000</p>
+                    <a href="#" class="agregar-carrito btn-2" data-id="PSA002">Agregar al carrito</a>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="assets/img-product/PT001.jpg" alt="Empanada de manzana">
+                <div class="product-decription">
+                    <h3>Empanada de manzana</h3>
+                    <p>Pastelería tradicional rellena de manzanas especiadas, perfecta para un dulce desayuno o merienda.</p>
+                    <p class="price">$3.000</p>
+                    <a href="#" class="agregar-carrito btn-2" data-id="PT001">Agregar al carrito</a>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="assets/img-product/PT002.jpg" alt="Tarta de Santiago"/>
+                <div class="product-decription">
+                    <h3>Tarta de Santiago</h3>
+                    <p>Tradicional tarta española hecha con almendras, azúcar, y huevos, una delicia para los amantes de los postres clásicos.</p>
+                    <p class="price">$6.000</p>
+                    <a href="#" class="agregar-carrito btn-2" data-id="PT002">Agregar al carrito</a>
+                </div>
+            </div>
+
+
+            <div class="product">
+                <img src="assets/img-product/PG001.jpg" alt="Brownie sin gluten">
+                <div class="product-decription">
+                    <h3>Brownie sin gluten</h3>
+                    <p>Rico y denso, este brownie es perfecto para quienes necesitan evitar el gluten sin sacrificar el sabor.</p>
+                    <p class="price">$4.000</p>
+                    <a href="#" class="agregar-carrito btn-2" data-id="PG001">Agregar al carrito</a>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="assets/img-product/PG002.jpg" alt="Pan sin gluten">
+                <div class="product-decription">
+                    <h3>Pan sin gluten</h3>
+                    <p>Suave y esponjoso, ideal para sándwiches o para acompañar cualquier comida.</p>
+                    <p class="price">$3.500</p>
+                    <a href="#" class="agregar-carrito btn-2" data-id="PG002">Agregar al carrito</a>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="assets/img-product/PV001.jpg" alt="Torta vegana de chocolate">
+                <div class="product-decription">
+                    <h3>Torta vegana de chocolate</h3>
+                    <p>Torta de chocolate húmeda y deliciosa, hecha sin productos de origen animal, perfecta para veganos.</p>
+                    <p class="price">$50.000</p>
+                    <a href="#" class="agregar-carrito btn-2" data-id="PV001">Agregar al carrito</a>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="assets/img-product/PV002.jpg" alt="Galletas veganas de avena<">
+                <div class="product-decription">
+                    <h3>Galletas veganas de avena</h3>
+                    <p>Crujientes y sabrosas, estas galletas son una excelente opción para un snack saludable y vegano.</p>
+                    <p class="price">$4.500</p>
+                    <a href="#" class="agregar-carrito btn-2" data-id="PV002">Agregar al carrito</a>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="assets/img-product/TE001.jpg" alt="Torta especial de cumpleaños">
+                <div class="product-decription">
+                    <h3>Torta especial de cumpleaños</h3>
+                    <p>Diseñada especialmente para celebraciones, personalizable con decoraciones y mensajes únicos.</p>
+                    <p class="price">$55.000</p>
+                    <a href="#" class="agregar-carrito btn-2" data-id="TE001">Agregar al carrito</a>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="assets/img-product/TE002.jpg" alt="Torta especial de bodas">
+                <div class="product-decription">
+                    <h3>Torta especial de bodas</h3>
+                    <p>Elegante y deliciosa, esta torta está diseñada para ser el centro de atención en cualquier boda.</p>
+                    <p class="price">$60.000</p>
+                    <a href="#" class="agregar-carrito btn-2" data-id="TE002">Agregar al carrito</a>
+                </div>
+            </div>
+
+        </div>
+    </main>
+        </div>
+
+
+    </div>
+
+</body>
+</html>
