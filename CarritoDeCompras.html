@@ -4,13 +4,41 @@
 <head>
     <meta charset="UTF-8">
     <title>Catalogo de Pasteles</title>
-    <link rel="stylesheet" href="assets/estiloCarrito.css">
+    <link rel="stylesheet" href="primerassets/estiloCarrito.css">
 </head>
 <body>
-    <header>
+    <header class="header">
+        <div class="menu container">
+            <img class="logo" src="assets/img/pastelera-mil-sabores-high-resolution-logo-transparent.png" alt="">
+            <input type="checkbox" id="menu"/>
+            <label for="menu">
+                <img src="assets/img/icons8-menu-96.png" class="menu-icono" alt="menu">
+            </label>
+            <nav class="nav-bar">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="catalogo.html">Catalogo</a></li>
+                    <li><a href="aboutus.html">Sobre Nosotros</a></li>
+                    <li><a href="#">Blogs y Noticias</a></li>
+                </ul>
+            </nav>
+
+            <div>
+                <div class="dropdown" style="float:right;">
+                    <button class="dropbtn"><img src="assets/img/icons8-usuario-femenino-en-círculo-100.png" alt=""></button>
+                    <div class="dropdown-content">
+                        <li><a href="sesion.html">Inicar sesión</a></li>
+                        <a href="CarritoDeCompras.html">Carrito de compra</a>
+                        <a href="Seguimiento.html">Seguiniento</a>
+                    </div>
+                </div>
+            </div>
+        </div> 
+    </header>
+    <!-- <header>
         <h1>Catalogo de Pasteles</h1>
         <button id="abrir-carrito"> Abrir Carrito (<span id="Contador-Carrito">0</span>)</button>
-    </header>
+    </header> -->
 
     <main>
         <section class="seleccion-producto">
@@ -63,7 +91,7 @@
         </div>
     </main>
 
-    <script src="CarritoLogica.js"></script>
+    <script src="JS/CarritoLogica.js"></script>
 </body>
 
 </html>
