@@ -227,3 +227,28 @@ img{
 .price{
     font-weight: 800;
 }
+
+.footer{
+    padding: 50px 0;
+    background-color: var(--color5);
+}
+
+.footer-content{
+    display: flex;
+    justify-content: space-between;
+}
+
+.link h3{
+    font-size: 10px;
+    color: white;
+    font-family: 'Lato', sans-serif;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.link a{
+    font-size: 16px;
+    color: #DCDCDC;
+    display: block;
+    margin-bottom: 10px;
+}

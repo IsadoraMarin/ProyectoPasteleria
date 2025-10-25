@@ -18,6 +18,14 @@ body {
     box-sizing: border-box;
 } */
 
+
+div .grid-div{
+    display: grid;
+    min-width: 100dvh;
+    grid-template-rows: 
+        auto 1fr auto;
+}
+
 *{
     margin: 0;
     padding: 0;
@@ -270,4 +278,29 @@ h1 {
 .boton-comprar:hover {
     background-color: #A0522D;
 
+}
+
+.footer{
+    padding: 50px 0;
+    background-color: var(--color5);
+}
+
+.footer-content{
+    display: flex;
+    justify-content: space-between;
+}
+
+.link h3{
+    font-size: 10px;
+    color: white;
+    font-family: 'Lato', sans-serif;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.link a{
+    font-size: 16px;
+    color: #DCDCDC;
+    display: block;
+    margin-bottom: 10px;
 }
